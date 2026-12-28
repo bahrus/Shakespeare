@@ -1,0 +1,2 @@
+const k=require('./kit'),fs=require('fs');const only=process.argv.slice(2);const path=require('path'),out=path.join(__dirname,'..','..');
+for(const m of ['./acts123','./acts45'])if(fs.existsSync(path.join(__dirname,m+'.js'))){const {S,M}=require(m);for(const id in S){if(only.length&&!only.includes(id))continue;S[id]();const f=path.join(out,`King_Lear_Act_${id[0]}_Scene_${id.slice(2)}.svg`);k.save(f,M[id][0],M[id][1],M[id][2],M[id][3]);if(/NaN|undefined/.test(fs.readFileSync(f,'utf8')))console.log('BAD',id);}}

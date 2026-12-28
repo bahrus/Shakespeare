@@ -50,6 +50,10 @@ This is the whole play, scene by scene and speech by speech, with nothing cut. I
 
 ### Scene 1. King Lear's palace
 
+![King Lear, enthroned on a circus drum, reaches toward Cordelia, who stands alone on a rose-coloured plain. Kent pleads between them; her sisters and their husbands gather behind the king, and a map lies divided in three.](Illustrations/King_Lear_Act_1_Scene_1.svg)
+
+*Nothing, my lord*
+
 *[Enter KENT, GLOUCESTER, and EDMUND]*
 
 **KENT**  
@@ -539,6 +543,10 @@ We must do something, and while the iron's hot.
 
 ### Scene 2. The Earl of Gloucester's castle
 
+![Edmund tucks a letter behind his back as his father Gloucester reaches out to see it.](Illustrations/King_Lear_Act_1_Scene_2.svg)
+
+*Why are you so eager to put away that letter?*
+
 *[Enter EDMUND, with a letter]*
 
 **EDMUND**  
@@ -736,6 +744,10 @@ All's fair to me that I can shape to fit.
 
 ### Scene 3. The Duke of Albany's palace
 
+![Goneril instructs her steward Oswald to slight her father while, through the tent opening, Lear returns from the hunt.](Illustrations/King_Lear_Act_1_Scene_3.svg)
+
+*Put on what weary negligence you please*
+
 *[Enter GONERIL, and OSWALD, her steward]*
 
 **GONERIL**  
@@ -784,6 +796,10 @@ At once to hold my course. Get dinner ready.
 *[Exeunt]*
 
 ### Scene 4. A hall in the same palace
+
+![The Fool holds out his cap to the disguised Kent while Lear watches from his seat and Goneril glares from the doorway.](Illustrations/King_Lear_Act_1_Scene_4.svg)
+
+*Here's my coxcomb*
 
 *[Enter KENT, disguised]*
 
@@ -1332,6 +1348,10 @@ Well, well. We'll see how it turns out.
 
 ### Scene 5. The courtyard of the same palace
 
+![Under a cooling evening sky, Lear holds his head as the Fool looks up at him and a gentleman waits with a horse.](Illustrations/King_Lear_Act_1_Scene_5.svg)
+
+*Keep me in balance. I do not want to be mad!*
+
 *[Enter LEAR, KENT, and the FOOL]*
 
 **LEAR**  
@@ -1436,6 +1456,10 @@ Come, boy.
 ## ACT TWO
 
 ### Scene 1. Gloucester's castle
+
+![By night, Edmund cuts his own arm as Edgar flees across the hills and Gloucester comes running with a torch.](Illustrations/King_Lear_Act_2_Scene_1.svg)
+
+*Fly, brother!*
 
 *[Enter EDMUND and CURAN, meeting]*
 
@@ -1680,6 +1704,10 @@ Your graces are most welcome.
 *[Exeunt]*
 
 ### Scene 2. Before Gloucester's castle
+
+![Kent sleeps sitting in the stocks outside the castle, Cordelia's letter in his hand, with the faint wheel of Fortune turning in the night sky.](Illustrations/King_Lear_Act_2_Scene_2.svg)
+
+*Fortune, good night. Smile once more, and turn your wheel!*
 
 *[Enter KENT and OSWALD, from different sides]*
 
@@ -1976,6 +2004,10 @@ Fortune, good night. Smile once more, and turn your wheel!
 
 ### Scene 3. A wood
 
+![In a leafless wood, Edgar stands stripped of his clothes, knotting his hair to become Poor Tom.](Illustrations/King_Lear_Act_2_Scene_3.svg)
+
+*As Edgar, I am nothing*
+
 *[Enter EDGAR]*
 
 **EDGAR**  
@@ -2004,6 +2036,10 @@ That's something yet. As Edgar, I am nothing.
 *[Exit]*
 
 ### Scene 4. Before Gloucester's castle. Kent in the stocks
+
+![Lear kneels between Regan and Goneril, who look coldly past him, as storm clouds gather and the Fool and Kent look on.](Illustrations/King_Lear_Act_2_Scene_4.svg)
+
+*Dear daughter, I confess that I am old*
 
 *[Enter LEAR, the FOOL, and a GENTLEMAN]*
 
@@ -2556,6 +2592,10 @@ My Regan counsels well. Come out of the storm.
 
 ### Scene 1. A heath
 
+![In the storm on the heath, Kent hands a ring and a purse to a gentleman bound for Cordelia.](Illustrations/King_Lear_Act_3_Scene_1.svg)
+
+*show her this ring*
+
 *[The storm continues. Enter KENT and a GENTLEMAN, meeting]*
 
 **KENT**  
@@ -2641,6 +2681,10 @@ Must shout out to the other.
 *[Exeunt in different directions]*
 
 ### Scene 2. Another part of the heath. The storm continues
+
+![Bareheaded, his white hair streaming, Lear throws up his arms to the lightning while the Fool huddles at his feet.](Illustrations/King_Lear_Act_3_Scene_2.svg)
+
+*Blow, winds, and crack your cheeks! Rage! Blow!*
 
 *[Enter LEAR and the FOOL]*
 
@@ -2772,6 +2816,10 @@ This prophecy Merlin shall make, for I live before his time.
 
 ### Scene 3. Gloucester's castle
 
+![By a single candle, Gloucester confides in Edmund, whose shadow looms on the wall behind him.](Illustrations/King_Lear_Act_3_Scene_3.svg)
+
+*The younger rises when the old men fall*
+
 *[Enter GLOUCESTER and EDMUND]*
 
 **GLOUCESTER**  
@@ -2795,6 +2843,10 @@ The younger rises when the old men fall.
 *[Exit]*
 
 ### Scene 4. The heath. Before a hovel
+
+![Outside a hovel in the storm, Lear tears at his shirt before the half-naked Poor Tom as the Fool, Kent and Gloucester with a torch look on.](Illustrations/King_Lear_Act_3_Scene_4.svg)
+
+*You are the thing itself*
 
 *[Enter LEAR, KENT, and the FOOL]*
 
@@ -3067,6 +3119,10 @@ No words, no words. Hush.
 
 ### Scene 5. Gloucester's castle
 
+![Cornwall sets a coronet on the head of Edmund, who holds the letter that betrays his father.](Illustrations/King_Lear_Act_3_Scene_5.svg)
+
+*it has made you Earl of Gloucester*
+
 *[Enter CORNWALL and EDMUND]*
 
 **CORNWALL**  
@@ -3099,6 +3155,10 @@ I will put my trust in you, and you shall find a dearer father in my love.
 *[Exeunt]*
 
 ### Scene 6. A room in a farmhouse near the castle
+
+![In a farmhouse, mad Lear accuses an empty stool as if it were Goneril, with Poor Tom and the Fool seated as judges and Kent in tears.](Illustrations/King_Lear_Act_3_Scene_6.svg)
+
+*I will arraign them now*
 
 *[Enter GLOUCESTER, LEAR, KENT, the FOOL, and EDGAR]*
 
@@ -3278,6 +3338,10 @@ Hide, hide.
 *[Exit]*
 
 ### Scene 7. Gloucester's castle
+
+![After the blinding: a servant with linen leads the bandaged Gloucester past an empty chair and cut ropes, as Regan helps the wounded Cornwall away.](Illustrations/King_Lear_Act_3_Scene_7.svg)
+
+*Turn out that eyeless villain*
 
 *[Enter CORNWALL, REGAN, GONERIL, EDMUND, and Servants]*
 
@@ -3532,6 +3596,10 @@ To soothe his bleeding face. Now, heaven help him!
 
 ### Scene 1. The heath
 
+![On the empty heath at daybreak, Poor Tom takes the hand of blind, bandaged Gloucester, while the Old Man who led him turns away in tears.](Illustrations/King_Lear_Act_4_Scene_1.svg)
+
+*Poor Tom shall lead you.*
+
 *[Enter EDGAR]*
 
 **EDGAR**  
@@ -3682,6 +3750,10 @@ Poor Tom shall lead you.
 *[Exeunt]*
 
 ### Scene 2. Before Albany's palace
+
+![Goneril hangs a chain about Edmund's neck as Oswald keeps watch and Albany approaches from the palace.](Illustrations/King_Lear_Act_4_Scene_2.svg)
+
+*Wear this. Spare speech.*
 
 *[Enter GONERIL and EDMUND]*
 
@@ -3873,6 +3945,10 @@ Tell me what more you know.
 
 ### Scene 3. The French camp near Dover
 
+![In the French camp near Dover, a gentleman tells Kent how Cordelia wept over the letters; sun and rain share the sky.](Illustrations/King_Lear_Act_4_Scene_3.svg)
+
+*Sunshine and rain at once: her smiles and tears*
+
 *[Enter KENT and a GENTLEMAN]*
 
 **KENT**  
@@ -3977,6 +4053,10 @@ Go along with me.
 
 ### Scene 4. The same. A tent
 
+![Cordelia, among the lily banners of France, sends searchers out to find her father while the Doctor stands by.](Illustrations/King_Lear_Act_4_Scene_4.svg)
+
+*Seek, seek for him*
+
 *[Enter, with drum and banners, CORDELIA, a DOCTOR, and Soldiers]*
 
 **CORDELIA**  
@@ -4029,6 +4109,10 @@ Soon may I hear and see him!
 *[Exeunt]*
 
 ### Scene 5. Gloucester's castle
+
+![Regan reaches for the sealed letter that Oswald holds away from her.](Illustrations/King_Lear_Act_4_Scene_5.svg)
+
+*Let me unseal the letter.*
 
 *[Enter REGAN and OSWALD]*
 
@@ -4118,6 +4202,10 @@ Farewell.
 *[Exeunt]*
 
 ### Scene 6. Fields near Dover
+
+![Lear, crowned with wild flowers, stands with outspread arms over blind Gloucester, who kneels; Edgar, in peasant clothes, looks on near the cliffs of Dover.](Illustrations/King_Lear_Act_4_Scene_6.svg)
+
+*Yes, every inch a king.*
 
 *[Enter GLOUCESTER, and EDGAR dressed like a peasant]*
 
@@ -4598,6 +4686,10 @@ Come, father, I will lodge you with a friend.
 
 ### Scene 7. A tent in the French camp
 
+![Rose light returns: Lear, waking in fresh garments, rests his hand in Cordelia's as she kneels before him; Kent, the Doctor and a gentleman watch.](Illustrations/King_Lear_Act_4_Scene_7.svg)
+
+*Sir, do you know me?*
+
 *[LEAR on a bed asleep, soft music playing; a GENTLEMAN and others attending. Enter CORDELIA, KENT, and the DOCTOR]*
 
 **CORDELIA**  
@@ -4804,6 +4896,10 @@ For good or ill, as this day's battle's fought.
 
 ### Scene 1. The British camp near Dover
 
+![Edmund, armed for battle, stands between Regan and Goneril beneath the British banners as Albany waits with his soldiers.](Illustrations/King_Lear_Act_5_Scene_1.svg)
+
+*Which shall I take?*
+
 *[Enter, with drum and banners, EDMUND, REGAN, Gentlemen, and Soldiers]*
 
 **EDMUND**  
@@ -4963,6 +5059,10 @@ Depends on my defense, not on debate.
 
 ### Scene 2. A field between the two camps
 
+![Edgar reaches down to raise blind Gloucester from beneath a tree while a lost battle smokes on the horizon.](Illustrations/King_Lear_Act_5_Scene_2.svg)
+
+*Ripeness is all. Come on.*
+
 *[Trumpets sound the attack. Enter, with drum and banners, LEAR, CORDELIA, and Soldiers; they cross the stage and exeunt. Enter EDGAR and GLOUCESTER]*
 
 **EDGAR**  
@@ -4995,6 +5095,10 @@ And that's true too.
 *[Exeunt]*
 
 ### Scene 3. The British camp near Dover
+
+![Lear enters carrying the dead Cordelia, the only colour left in a grey world, as Kent kneels and Edgar and Albany stand helpless; her sisters lie shrouded behind.](Illustrations/King_Lear_Act_5_Scene_3.svg)
+
+*Howl, howl, howl, howl!*
 
 *[Enter, in triumph, with drum and banners, EDMUND; LEAR and CORDELIA, prisoners; a CAPTAIN and Soldiers]*
 
