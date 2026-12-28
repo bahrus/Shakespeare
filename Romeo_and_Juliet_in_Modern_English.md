@@ -52,6 +52,10 @@ This is the whole play, scene by scene and speech by speech. It follows the comm
 
 ### Prologue
 
+![Matching Capulet and Montague palaces face each other across a square in Verona. Servants cross swords between them while Juliet and Romeo reach toward each other beneath two stars.](Illustrations/Romeo_and_Juliet_Act_1_Prologue.svg)
+
+*Two households, equal in their dignity*
+
 *[Enter CHORUS]*
 
 **CHORUS**  
@@ -71,6 +75,10 @@ If you will lend us patient ears to hear it,
 What we miss here, our toil will strive to clear it.
 
 ### Scene 1. Verona. A public square
+
+![Prince Escalus, on the steps of the square, commands the brawling Capulets and Montagues to drop their swords.](Illustrations/Romeo_and_Juliet_Act_1_Scene_1.svg)
+
+*Throw to the ground your weapons, forged in anger*
 
 *[Enter SAMPSON and GREGORY, of the house of Capulet, armed with swords and shields]*
 
@@ -509,6 +517,10 @@ I'll prove that lesson, or I'll die in debt.
 
 ### Scene 2. A street
 
+![On a Verona street, Capulet's servant asks Romeo to read the guest list aloud while Benvolio looks on.](Illustrations/Romeo_and_Juliet_Act_1_Scene_2.svg)
+
+*Please, sir, can you read?*
+
 *[Enter CAPULET, PARIS, and a SERVANT]*
 
 **CAPULET**  
@@ -665,6 +677,10 @@ But to rejoice in splendor of my own.
 *[Exeunt]*
 
 ### Scene 3. A room in Capulet's house
+
+![The Nurse, seated, tells her story to Juliet and Lady Capulet; a dovehouse stands beyond the window.](Illustrations/Romeo_and_Juliet_Act_1_Scene_3.svg)
+
+*It's eleven years now since the earthquake came*
 
 *[Enter LADY CAPULET and the NURSE]*
 
@@ -842,6 +858,10 @@ Go, girl, find happy nights for happy days.
 *[Exeunt]*
 
 ### Scene 4. A street
+
+![By torchlight, Mercutio conjures Queen Mab, riding in her hazelnut chariot across a cloud, for Romeo, Benvolio and the maskers.](Illustrations/Romeo_and_Juliet_Act_1_Scene_4.svg)
+
+*Oh, then I see Queen Mab has been with you*
 
 *[Enter ROMEO, MERCUTIO, BENVOLIO, with five or six Maskers, Torchbearers, and others]*
 
@@ -1024,6 +1044,10 @@ Strike, drum.
 *[Exeunt]*
 
 ### Scene 5. A hall in Capulet's house
+
+![Romeo and Juliet touch palms at the Capulet ball while guests dance, musicians play, and Capulet restrains Tybalt.](Illustrations/Romeo_and_Juliet_Act_1_Scene_5.svg)
+
+*And palm to palm is holy pilgrims' kiss*
 
 *[Musicians waiting. Enter Servingmen with napkins]*
 
@@ -1325,6 +1349,10 @@ And tempers their extremes with extreme sweet.
 
 ### Scene 1. A lane by the wall of Capulet's orchard
 
+![Benvolio and Mercutio call for Romeo in the moonlit lane while he hides on the other side of the orchard wall.](Illustrations/Romeo_and_Juliet_Act_2_Scene_1.svg)
+
+*Romeo! My cousin Romeo!*
+
 *[Enter ROMEO]*
 
 **ROMEO**  
@@ -1397,6 +1425,10 @@ To seek him here who does not mean to be found.
 *[Exeunt]*
 
 ### Scene 2. Capulet's orchard
+
+![Under the moon, Romeo reaches up toward Juliet, who stands on the balcony above with a hand raised to her chin.](Illustrations/Romeo_and_Juliet_Act_2_Scene_2.svg)
+
+*It is the east, and Juliet is the sun*
 
 *[Enter ROMEO]*
 
@@ -1732,6 +1764,10 @@ His help to beg, and my good luck to tell.
 
 ### Scene 3. Friar Laurence's cell
 
+![At sunrise, Friar Laurence gathers herbs into a basket outside his cell as Romeo arrives.](Illustrations/Romeo_and_Juliet_Act_2_Scene_3.svg)
+
+*The gray-eyed morning smiles on frowning night*
+
 *[Enter FRIAR LAURENCE, with a basket]*
 
 **FRIAR LAURENCE**  
@@ -1874,6 +1910,10 @@ Wisely and slow. By stumbling, speed's a waste.
 *[Exeunt]*
 
 ### Scene 4. A street
+
+![Mercutio sweeps off his hat in a mocking bow to the Nurse and Peter, who carries her fan, as Romeo and Benvolio watch.](Illustrations/Romeo_and_Juliet_Act_2_Scene_4.svg)
+
+*A sail, a sail!*
 
 *[Enter BENVOLIO and MERCUTIO]*
 
@@ -2187,6 +2227,10 @@ Peter, take my fan, and go ahead, and quickly.
 
 ### Scene 5. Capulet's orchard
 
+![In the orchard, Juliet kneels and pleads for news while the Nurse, on a bench, complains of her aching head and back.](Illustrations/Romeo_and_Juliet_Act_2_Scene_5.svg)
+
+*Sweet, sweet, sweet nurse, tell me, what says my love?*
+
 *[Enter JULIET]*
 
 **JULIET**  
@@ -2307,6 +2351,10 @@ Hurry to high fortune! Honest nurse, farewell.
 
 ### Scene 6. Friar Laurence's cell
 
+![Friar Laurence blesses Juliet and Romeo, who join hands before the altar of his cell.](Illustrations/Romeo_and_Juliet_Act_2_Scene_6.svg)
+
+*Till holy church has joined the two in one*
+
 *[Enter FRIAR LAURENCE and ROMEO]*
 
 **FRIAR LAURENCE**  
@@ -2374,6 +2422,10 @@ Till holy church has joined the two in one.
 ## ACT THREE
 
 ### Scene 1. A public square
+
+![Wounded, Mercutio sinks into Benvolio's arms and shakes his fist as Romeo looks on in horror and Tybalt flees.](Illustrations/Romeo_and_Juliet_Act_3_Scene_1.svg)
+
+*A plague on both your houses!*
 
 *[Enter MERCUTIO, BENVOLIO, a PAGE, and Servants]*
 
@@ -2691,6 +2743,10 @@ Mercy but murders, pardoning those who kill.
 
 ### Scene 2. Capulet's orchard
 
+![The Nurse wrings her hands before Juliet, the rope ladder thrown down between them.](Illustrations/Romeo_and_Juliet_Act_3_Scene_2.svg)
+
+*Ah me! What news? Why do you wring your hands?*
+
 *[Enter JULIET]*
 
 **JULIET**  
@@ -2894,6 +2950,10 @@ And bid him come to take his last good night.
 *[Exeunt]*
 
 ### Scene 3. Friar Laurence's cell
+
+![Romeo weeps on the floor of the cell while Friar Laurence points him out to the Nurse, who holds up Juliet's ring.](Illustrations/Romeo_and_Juliet_Act_3_Scene_3.svg)
+
+*There on the ground, made drunk with his own tears*
 
 *[Enter FRIAR LAURENCE]*
 
@@ -3174,6 +3234,10 @@ Farewell.
 
 ### Scene 4. A room in Capulet's house
 
+![By candlelight, Capulet clasps hands with Count Paris on the marriage as Lady Capulet watches.](Illustrations/Romeo_and_Juliet_Act_3_Scene_4.svg)
+
+*She shall be married to this noble earl*
+
 *[Enter CAPULET, LADY CAPULET, and PARIS]*
 
 **CAPULET**  
@@ -3232,6 +3296,10 @@ Good night.
 *[Exeunt]*
 
 ### Scene 5. Capulet's orchard
+
+![At daybreak, Romeo on the rope ladder reaches back to Juliet at her window; a lark sings in the pomegranate tree.](Illustrations/Romeo_and_Juliet_Act_3_Scene_5.svg)
+
+*It was the lark, the herald of the morning*
 
 *[Enter ROMEO and JULIET above, at the window]*
 
@@ -3651,6 +3719,10 @@ If all else fails, I have the power to die.
 
 ### Scene 1. Friar Laurence's cell
 
+![Friar Laurence holds out the sleeping potion to Juliet in his cell while Paris departs through the door.](Illustrations/Romeo_and_Juliet_Act_4_Scene_1.svg)
+
+*Take this small vial*
+
 *[Enter FRIAR LAURENCE and PARIS]*
 
 **FRIAR LAURENCE**  
@@ -3854,6 +3926,10 @@ Farewell, dear father!
 
 ### Scene 2. The hall in Capulet's house
 
+![Juliet kneels before her father to beg his pardon as Lady Capulet, the Nurse and a servant look on.](Illustrations/Romeo_and_Juliet_Act_4_Scene_2.svg)
+
+*Pardon, I beseech you!*
+
 *[Enter CAPULET, LADY CAPULET, the NURSE, and two Servingmen]*
 
 **CAPULET**  
@@ -3951,6 +4027,10 @@ Since this same wayward girl is so reformed.
 
 ### Scene 3. Juliet's room
 
+![Alone at night by candlelight, Juliet raises the vial, her dagger laid on the bed, as Tybalt's pale ghost appears.](Illustrations/Romeo_and_Juliet_Act_4_Scene_3.svg)
+
+*Romeo, I come! This do I drink to you*
+
 *[Enter JULIET and the NURSE]*
 
 **JULIET**  
@@ -4033,6 +4113,10 @@ Romeo, I come! This do I drink to you.
 
 ### Scene 4. The hall in Capulet's house
 
+![Capulet directs the wedding cooking: a spit turns at the fire while servants carry logs and quinces and the Nurse holds the keys.](Illustrations/Romeo_and_Juliet_Act_4_Scene_4.svg)
+
+*You there, fetch drier logs*
+
 *[Enter LADY CAPULET and the NURSE]*
 
 **LADY CAPULET**  
@@ -4109,6 +4193,10 @@ Make haste, I say.
 *[Exeunt]*
 
 ### Scene 5. Juliet's room
+
+![Juliet lies as if dead on her bed, mourned by the Nurse, her parents and Paris, while Friar Laurence prays.](Illustrations/Romeo_and_Juliet_Act_4_Scene_5.svg)
+
+*Death lies on her like an untimely frost*
 
 *[Enter the NURSE]*
 
@@ -4363,6 +4451,10 @@ Hang him, Jack! Come, we'll go in here, wait for the mourners, and stay for dinn
 
 ### Scene 1. Mantua. A street
 
+![In Mantua, Romeo offers a purse of gold to a ragged apothecary, whose shop is hung with an alligator and a tortoise.](Illustrations/Romeo_and_Juliet_Act_5_Scene_1.svg)
+
+*Come here, man. I can see that you are poor*
+
 *[Enter ROMEO]*
 
 **ROMEO**  
@@ -4496,6 +4588,10 @@ To Juliet's grave, for there I must use you.
 
 ### Scene 2. Friar Laurence's cell
 
+![In a cloister, Friar John hands the undelivered letter back to a dismayed Friar Laurence.](Illustrations/Romeo_and_Juliet_Act_5_Scene_2.svg)
+
+*I could not send it (here it is again)*
+
 *[Enter FRIAR JOHN]*
 
 **FRIAR JOHN**  
@@ -4551,6 +4647,10 @@ Poor living corpse, closed in a dead man's tomb!
 *[Exit]*
 
 ### Scene 3. A churchyard; in it a tomb belonging to the Capulets
+
+![Over the tomb where Romeo and Juliet lie side by side, Capulet and Montague clasp hands before the Prince.](Illustrations/Romeo_and_Juliet_Act_5_Scene_3.svg)
+
+*O brother Montague, give me your hand*
 
 *[Enter PARIS, and his PAGE, bearing flowers and a torch]*
 
